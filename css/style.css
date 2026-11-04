@@ -519,6 +519,35 @@ a.card:hover { background: rgba(23, 25, 28, 0.03); }
 .chaos h4 { margin-bottom: 0.25rem; }
 .chaos p { font-size: 0.9375rem; color: var(--ink-soft); }
 
+/* ---------- Screenshots (figure + caption) ---------- */
+
+.shots {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem 2rem;
+}
+
+@media (min-width: 860px) {
+    .shots { grid-template-columns: repeat(2, 1fr); }
+}
+
+.shot { margin: 0; }
+
+.shot a { display: block; max-width: 585px; }
+
+.shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line-strong);
+}
+
+.shot a:hover img { border-color: var(--accent); }
+
+.shot figcaption { padding-top: 1rem; }
+.shot .eyebrow { margin-bottom: 0.5rem; }
+.shot figcaption p { font-size: 0.9375rem; color: var(--ink-soft); }
+
 /* ---------- Footer ---------- */
 
 .site-footer {

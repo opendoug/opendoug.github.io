@@ -14,6 +14,10 @@ WaltersWorks has three service lines: ExecWorks (executive leadership), DataWork
 
 - [Triage](https://waltersworks.com/triage.html): A WebWorks case study describing an AI-assisted pipeline that turns voice memos and email into an automated calendar-scheduling system.
 
+## Resources
+
+- [AI Predicts. You Decide.](https://waltersworks.com/ai-predicts-you-decide.html): A free 12-page white paper (PDF) for business owners and managers on bringing AI into a business without the hype or the risk -- how AI works, checking its work, preparing data, AI agents, choosing tools, and building internal AI champions.
+
 ## About
 
 - [About Doug](https://waltersworks.com/about.html): Background on Doug Walters -- 20+ years across technology, marketing, sales, logistics, education, construction, and real estate; founder of Connected York County; University of the People graduate.

@@ -598,6 +598,80 @@ a.card:hover { background: rgba(23, 25, 28, 0.03); }
 .shot .eyebrow { margin-bottom: 0.5rem; }
 .shot figcaption p { font-size: 0.9375rem; color: var(--ink-soft); }
 
+/* ---------- White paper promo + cover ---------- */
+
+.promo { border-bottom: 1px solid var(--line); }
+
+.promo-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.promo h2 { font-size: 1.875rem; margin-bottom: 1rem; }
+.promo h2 em { font-style: normal; color: var(--accent); }
+.promo p { color: var(--ink-soft); margin-bottom: 2rem; max-width: 60ch; }
+
+/* A drawn "cover" for the PDF: no image, just type and rules. */
+.doc-cover {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 190px;
+    aspect-ratio: 8.5 / 11;
+    margin: 0 auto;
+    padding: 1.75rem 1.5rem;
+    border: 1px solid var(--line-strong);
+    border-top: 6px solid var(--accent);
+    background: #fff;
+    box-shadow: 8px 8px 0 rgba(23, 25, 28, 0.12);
+    color: var(--ink);
+    text-decoration: none;
+}
+
+a.doc-cover:hover { box-shadow: 8px 8px 0 rgba(29, 78, 216, 0.25); }
+
+.doc-kicker {
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+}
+
+.doc-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+}
+
+.doc-title em { font-style: normal; color: var(--accent); }
+
+.doc-meta {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+}
+
+@media (min-width: 700px) {
+    .promo-grid { grid-template-columns: 240px 1fr; gap: 3.5rem; }
+    .doc-cover { max-width: 240px; }
+    .hero .doc-cover { max-width: 260px; }
+}
+
+.download-note {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+}
+
+.callout .download-note { margin-top: 1rem; }
+
 /* ---------- Footer ---------- */
 
 .site-footer {

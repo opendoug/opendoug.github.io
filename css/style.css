@@ -338,6 +338,7 @@ code {
 
 /* Keep long-form text at a readable line length inside the wide container. */
 .prose, .post-entry p { max-width: 75ch; }
+.prose.centered { margin: 0 auto; text-align: center; }
 
 .prose h2 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1.25rem; }
 .prose h2:first-child { margin-top: 0; }

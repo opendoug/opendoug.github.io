@@ -18,7 +18,7 @@
     --flag: #b3261e;     /* errors / chaos */
 
     --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
-    --content-width: 860px;
+    --content-width: 1080px;
 }
 
 * { box-sizing: border-box; }
@@ -335,6 +335,9 @@ code {
 }
 
 .hero-grid .terminal { display: none; }
+
+/* Keep long-form text at a readable line length inside the wide container. */
+.prose, .post-entry p { max-width: 75ch; }
 
 .prose h2 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1.25rem; }
 .prose h2:first-child { margin-top: 0; }

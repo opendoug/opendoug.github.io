@@ -706,3 +706,29 @@ a.doc-cover:hover { box-shadow: 8px 8px 0 rgba(29, 78, 216, 0.25); }
 .app-icon { display: block; width: 96px; height: 96px; margin-bottom: 1.5rem; border: 1px solid var(--line-strong); }
 .shot.wide { margin: 2rem 0; }
 .shot.wide a { max-width: 640px; }
+
+/* ---------- Home hero portrait ---------- */
+
+.portrait { position: relative; width: 100%; max-width: 340px; margin: 0 auto; }
+.portrait img { display: block; width: 100%; height: auto; }
+
+/* Positioned over the sky and jacket, clear of the face. */
+.bubble {
+    position: absolute;
+    background: var(--paper);
+    border: 1px solid var(--ink);
+    border-radius: 1.25rem;
+    padding: 0.625rem 0.875rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    box-shadow: 4px 4px 0 rgba(23, 25, 28, 0.2);
+}
+
+.bubble-tagline { top: 9%; right: 0; max-width: 40%; border-bottom-left-radius: 0.25rem; }
+.bubble-name { bottom: 3%; left: 0; border-top-right-radius: 0.25rem; }
+.bubble-name strong, .bubble-name a { display: block; }
+
+@media (min-width: 760px) {
+    .hero-grid.has-portrait { grid-template-columns: 1.4fr 1fr; }
+    .portrait { max-width: 440px; }
+}
